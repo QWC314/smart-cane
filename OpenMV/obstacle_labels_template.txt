@@ -1,0 +1,40 @@
+background
+person
+pedestrian
+vehicle
+car
+bus
+truck
+van
+bike
+bicycle
+motorbike
+motorcycle
+chair
+bench
+sofa
+table
+desk
+step
+stair
+stairs
+curb
+tree
+plant
+pole
+post
+cone
+traffic cone
+barrier
+fence
+wall
+door
+box
+carton
+backpack
+suitcase
+trash
+trash can
+traffic_light
+traffic light
+generic

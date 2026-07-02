@@ -1,0 +1,21 @@
+
+--- PAGE 1 ---
+Module firmware burning method  
+1. Voice chip burning steps  
+1.1 Device connection  
+1.2. Open the burning software  
+Open the voice chip firmware burning tool folder in the attachment and click 
+"PACK_UPDATE_TOOL.exe"
+Select CI1302 chip, then click "Upgrade"
+
+--- PAGE 2 ---
+Click to select I just made the firmware and found the factory firmware "CI1302_ EN _ 
+SingleMic_ V00916_UART1_115200_2M" in the attachment.
+Find the corresponding serial port number and click to select
+
+
+--- PAGE 3 ---
+Turn the slide switch to position 1, 1 represents the firmware burning of the voice chip (that 
+is, the left side)
+After dialing to the corresponding position, press the RST button on the voice interaction 
+module to enter the burning process and wait for the burning to succeed.

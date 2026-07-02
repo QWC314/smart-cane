@@ -1,0 +1,18 @@
+CI1302 custom passive broadcast mapping for the smart cane:
+
+#define CI1302_ID_RED           0x90U  // 前方检测到红色物体
+#define CI1302_ID_GREEN         0x91U  // 前方检测到绿色物体
+#define CI1302_ID_TREE          0x92U  // 前方有树木
+#define CI1302_ID_TRAFFIC_LIGHT 0x93U  // 前方有红绿灯
+#define CI1302_ID_PERSON        0x94U  // 前方有行人
+#define CI1302_ID_VEHICLE       0x95U  // 前方有车辆
+#define CI1302_ID_STEP          0x96U  // 前方有台阶
+#define CI1302_ID_OBSTACLE      0x97U  // 前方有障碍物
+#define CI1302_ID_AVOID         0x98U  // 请注意避让
+#define CI1302_ID_FALL          0x99U  // 检测到摔倒
+#define CI1302_ID_SOS_SENDING   0x9AU  // 正在发送求救短信
+#define CI1302_ID_GPS_OK        0x9BU  // 定位成功
+#define CI1302_ID_SYSTEM_READY  0x9CU  // 系统准备就绪
+
+UART frame format:
+AA 55 FF <ID> FB

@@ -1,0 +1,14 @@
+﻿id_hex,function_type,broadcast_mode,voice_text_cn,usage
+90,Broadcast words,Passive,前方检测到红色物体,OpenMV detects RED
+91,Broadcast words,Passive,前方检测到绿色物体,OpenMV detects GREEN
+92,Broadcast words,Passive,前方有树木,Future object detection: tree
+93,Broadcast words,Passive,前方有红绿灯,Future object detection: traffic light
+94,Broadcast words,Passive,前方有行人,Future object detection: person
+95,Broadcast words,Passive,前方有车辆,Future object detection: vehicle
+96,Broadcast words,Passive,前方有台阶,Future obstacle: step/stairs
+97,Broadcast words,Passive,前方有障碍物,Generic obstacle
+98,Broadcast words,Passive,请注意避让,General warning
+99,Broadcast words,Passive,检测到摔倒,MPU fall detected
+9A,Broadcast words,Passive,正在发送求救短信,SIM800C SOS stage
+9B,Broadcast words,Passive,定位成功,SIM800C/GPS stage
+9C,Broadcast words,Passive,系统准备就绪,System ready
